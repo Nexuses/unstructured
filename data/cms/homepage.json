@@ -1,0 +1,34 @@
+{
+  "leadIds": [
+    "screen-time-three-questions",
+    "differentiation-class-of-45",
+    "observation-without-fear"
+  ],
+  "expertTalkIds": [
+    "play-is-serious",
+    "exam-anxiety-talk",
+    "principal-on-change"
+  ],
+  "forumPostIds": [
+    "f1",
+    "f2",
+    "f6"
+  ],
+  "sectionOrder": [
+    "lead",
+    "latest",
+    "trending",
+    "forum",
+    "expert",
+    "newsletter",
+    "topics"
+  ],
+  "hiddenSections": [],
+  "trendingDays": 7,
+  "pinnedTrendingIds": [
+    "tuition-trap",
+    "mother-tongue-first",
+    "beyond-marks",
+    "students-stop-asking-questions"
+  ]
+}

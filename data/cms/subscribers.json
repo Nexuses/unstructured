@@ -1,0 +1,10 @@
+[
+  {
+    "id": "d52da286-1331-4f13-a9e9-3ea93dc108c4",
+    "email": "reader@example.com",
+    "status": "pending",
+    "source": "test",
+    "role": "Parent",
+    "createdAt": "2026-12-15T10:00:31.384Z"
+  }
+]

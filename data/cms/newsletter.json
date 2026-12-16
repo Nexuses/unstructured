@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "december-2026",
+    "month": "December 2026",
+    "title": [
+      "Beyond the",
+      "Report Card"
+    ],
+    "coverImg": "marksbig",
+    "note": "December is report-card month in many Indian schools. This issue looks at what a mark can tell parents, teachers and principals, what it can’t, and how schools are beginning to report on the rest.",
+    "articleIds": [
+      "what-marks-tell-us",
+      "beyond-marks",
+      "praise-effort-marks",
+      "exit-ticket",
+      "case-parents-assessment"
+    ],
+    "current": true,
+    "status": "published",
+    "bg": "#040F21"
+  },
+  {
+    "slug": "november-2026",
+    "month": "November 2026",
+    "title": [
+      "Growing Up",
+      "With Screens"
+    ],
+    "coverImg": "screens",
+    "note": "",
+    "articleIds": [],
+    "current": false,
+    "status": "published",
+    "bg": "#0015FC"
+  },
+  {
+    "slug": "october-2026",
+    "month": "October 2026",
+    "title": [
+      "Learning",
+      "to Read"
+    ],
+    "coverImg": "readteach",
+    "note": "",
+    "articleIds": [],
+    "current": false,
+    "status": "published",
+    "bg": "#0A1A9E"
+  },
+  {
+    "slug": "september-2026",
+    "month": "September 2026",
+    "title": [
+      "The Teachers",
+      "Who Stay"
+    ],
+    "coverImg": "peers",
+    "note": "",
+    "articleIds": [],
+    "current": false,
+    "status": "published",
+    "bg": "#4F5CFF"
+  }
+]

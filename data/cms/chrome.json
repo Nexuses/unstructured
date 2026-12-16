@@ -1,0 +1,197 @@
+{
+  "navItems": [
+    {
+      "href": "/latest",
+      "label": "Latest",
+      "key": "latest",
+      "accent": false
+    },
+    {
+      "href": "/topics",
+      "label": "Topics",
+      "key": "topics",
+      "accent": false
+    },
+    {
+      "href": "/classroom-cases",
+      "label": "Classroom Cases",
+      "key": "classroom-cases",
+      "accent": false
+    },
+    {
+      "href": "/newsletter",
+      "label": "Newsletter",
+      "key": "newsletter",
+      "accent": false
+    },
+    {
+      "href": "/reading-lists",
+      "label": "Reading Lists",
+      "key": "reading-lists",
+      "accent": false
+    },
+    {
+      "href": "/the-forum",
+      "label": "The Forum",
+      "key": "the-forum",
+      "accent": true
+    }
+  ],
+  "footerColumns": [
+    {
+      "title": "Explore",
+      "links": [
+        {
+          "label": "My Library",
+          "href": "/my-library"
+        },
+        {
+          "label": "The Latest",
+          "href": "/latest"
+        },
+        {
+          "label": "All Topics",
+          "href": "/topics"
+        },
+        {
+          "label": "Expert Talks",
+          "href": "/expert-talks"
+        },
+        {
+          "label": "Classroom Cases",
+          "href": "/classroom-cases"
+        },
+        {
+          "label": "Newsletter",
+          "href": "/newsletter"
+        },
+        {
+          "label": "Reading Lists",
+          "href": "/reading-lists"
+        },
+        {
+          "label": "The Forum",
+          "href": "/the-forum"
+        }
+      ]
+    },
+    {
+      "title": "For",
+      "links": [
+        {
+          "label": "Parents",
+          "href": "/for-parents"
+        },
+        {
+          "label": "Teachers",
+          "href": "/for-teachers"
+        },
+        {
+          "label": "School Leaders",
+          "href": "/for-leaders"
+        }
+      ]
+    },
+    {
+      "title": "About",
+      "links": [
+        {
+          "label": "About Us",
+          "href": "/about"
+        },
+        {
+          "label": "Write for Unstructured",
+          "href": "/about#write"
+        },
+        {
+          "label": "Contact Us",
+          "href": "/contact"
+        },
+        {
+          "label": "Accessibility",
+          "href": "/about#accessibility"
+        }
+      ]
+    },
+    {
+      "title": "Account",
+      "links": [
+        {
+          "label": "My Library",
+          "href": "/my-library"
+        },
+        {
+          "label": "Topic Feeds",
+          "href": "/account/topic-feeds"
+        },
+        {
+          "label": "Account Settings",
+          "href": "/account/settings"
+        },
+        {
+          "label": "Email Preferences",
+          "href": "/account/email-preferences"
+        },
+        {
+          "label": "Help Center",
+          "href": "/about#help"
+        }
+      ]
+    },
+    {
+      "title": "Follow",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "href": "#"
+        },
+        {
+          "label": "Instagram",
+          "href": "#"
+        },
+        {
+          "label": "X",
+          "href": "#"
+        },
+        {
+          "label": "Facebook",
+          "href": "#"
+        },
+        {
+          "label": "YouTube",
+          "href": "#"
+        },
+        {
+          "label": "WhatsApp Channel",
+          "href": "#"
+        }
+      ]
+    }
+  ],
+  "legalLinks": [
+    {
+      "label": "About Sampark Foundation",
+      "href": "https://www.samparkfoundation.org"
+    },
+    {
+      "label": "Careers",
+      "href": "#"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/about#privacy"
+    },
+    {
+      "label": "Cookie Policy",
+      "href": "/about#cookies"
+    },
+    {
+      "label": "Terms of Use",
+      "href": "/about#terms"
+    },
+    {
+      "label": "Copyright Information",
+      "href": "/about#copyright"
+    }
+  ]
+}
